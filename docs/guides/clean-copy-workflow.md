@@ -55,6 +55,8 @@ The extension processes supplied content locally, makes no network calls and sto
 
 ## Next: make the words clearer
 
+Paste a short, cleaned excerpt from your own site into [By Nowak’s free homepage writing tool](https://github.com/bynowak/sitecheck/tree/main/docs/guides/field-guides). Edit the headline, supporting detail and button, then save a plain-text brief. The same page includes printable worksheets and optional copy services in English and Polish.
+
 Formatting and messaging are different jobs. Use the free [10-minute landing page clarity check](https://github.com/bynowak/sitecheck/blob/main/docs/guides/clear-copy-checklist.md) to review your headline, offer and next step.
 
 For feedback on one page and five social posts, ByNowak's existing **$120 Mini Audit** includes tone issues, rewritten examples and practical recommendations. English and Polish. [Get the Mini Audit through Stripe](https://buy.stripe.com/dRm8wPcLo6HT9pKh1c5gc00?client_reference_id=github_cleanclip_workflow_audit) or [inquire by email](mailto:business@bynowak.com?subject=Mini%20Audit%20enquiry).
